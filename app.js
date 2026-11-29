@@ -124,19 +124,19 @@ const films = {
   c6: {
     title:'Corvette C6', category:'INSIDE THE SHOP',
     description:'A red Corvette C6 on the floor at Staggered Performance. A look at the car, the space, and a little time behind the scenes.',
-    file:'./assets/c6-clip.mp4',poster:'./assets/c6-poster.jpg',
+    file:'./assets/c6-sound.mp4',poster:'./assets/c6-poster.jpg',
     original:'https://www.instagram.com/reel/DflG-AeT0l2/',length:'16 seconds',service:'Performance upgrades'
   },
   headers: {
     title:'C6 headers\n& mid-pipe', category:'PERFORMANCE WORK',
     description:'A black Corvette C6 in for headers and a full mid-pipe, as shared by the shop. Take a closer look at the car inside the garage.',
-    file:'./assets/headers-clip.mp4',poster:'./assets/headers-poster.jpg',
+    file:'./assets/headers-sound.mp4',poster:'./assets/headers-poster.jpg',
     original:'https://www.instagram.com/reel/DeUuJqOzPSg/',length:'20 seconds',service:'Exhaust fabrication & welding'
   },
   bmw: {
     title:'BMW at the shop', category:'FROM THE SHOP’S COLLECTION',
     description:'A white BMW inside the workshop, from the video supplied by the shop. BMW projects are welcome—ask about your specific vehicle and the work you have in mind.',
-    file:'./assets/bmw-upload.mp4',poster:'./assets/bmw-upload.jpg',
+    file:'./assets/bmw-sound.mp4',poster:'./assets/bmw-upload.jpg',
     original:null,length:'10 seconds',service:'Repairs & maintenance'
   }
 };
@@ -155,13 +155,13 @@ function setFilm(key) {
   document.querySelector('#film-title').textContent = film.title;
   document.querySelector('#film-category').textContent = film.category;
   document.querySelector('#film-description').textContent = film.description;
-  document.querySelector('#film-format').textContent = `${film.length} · Silent highlight${film.original ? ' · Original reel on Instagram' : ' · Supplied by the shop'}`;
+  document.querySelector('#film-format').textContent = `${film.length}${film.original ? ' · From Instagram' : ' · Supplied by the shop'}`;
   document.querySelector('#film-original').hidden = !film.original;
   if (film.original) document.querySelector('#film-original').href = film.original;
   document.querySelector('#film-status').textContent = '';
   projectVideo.poster = film.poster;
   projectVideo.src = film.file;
-  projectVideo.setAttribute('aria-label', `${film.title.replace('\n',' ')} — silent video highlight`);
+  projectVideo.setAttribute('aria-label', `${film.title.replace('\n',' ')} — project video`);
   projectVideo.load();
   if (filmDialog.open) projectVideo.play().catch(() => {});
 }

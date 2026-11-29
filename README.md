@@ -23,3 +23,5 @@ QR downloads: `review-qr.png` (print quality, 1312 px) and `review-qr.svg` (scal
 After editing, publish the complete static directory to the same Cloudflare Pages Direct Upload project and update this GitHub source backup. The public upload archive excludes README.md.
 
 Canonical metadata and `sitemap.xml` use the Cloudflare address. Shop branding and media remain the property of their respective owners. Font licenses are included in `assets`.
+
+Project videos opened by visitors include their original audio and native volume controls. The decorative hero loop remains muted. The Corvette C6 highlight uses the matching audio from 60.0–75.7 seconds of its original reel; the headers clip uses its original audio from the start. BMW audio comes from the shop’s original uploaded video.
