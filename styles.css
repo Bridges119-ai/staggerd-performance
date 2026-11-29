@@ -386,3 +386,18 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
   .review-photo>img{object-position:50% 54%}.review-photo figcaption{font-size:.6875rem}
   .review-footer{display:flex;flex-direction:column;gap:7px;padding-block:22px 28px;font-size:.8125rem}
 }
+
+/* One headline and one inquiry action on the opening screen. */
+.hero{height:625px;min-height:0}
+.hero-content{padding-top:90px}
+.hero .hero-actions{gap:0}
+.projects-side [data-photo="style"] img{object-position:50% 70%}
+.projects-side [data-photo="welding"] img{object-position:50% 60%}
+@media(max-width:900px){.hero-content{padding-top:85px}}
+@media(max-width:700px){
+  .hero{height:660px;min-height:0}
+  .hero-content{padding-top:42px}
+  .hero-art{inset:120px 0 0}
+  .hero .hero-actions{margin-top:25px}
+  .hero .hero-actions .button{min-height:50px;padding-inline:23px}
+}

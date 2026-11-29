@@ -327,8 +327,10 @@ ambientToggle.addEventListener('click', () => {
   manuallyPaused = !ambientVideo.paused;
   syncAmbient();
 });
+const mobileContactBar = document.querySelector('.mobile-contact-bar');
 const heroObserver = new IntersectionObserver(entries => {
   heroInView = entries[0].isIntersecting;
+  mobileContactBar.hidden = heroInView;
   syncAmbient();
 },{threshold:.05});
 heroObserver.observe(document.querySelector('.hero'));
