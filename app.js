@@ -210,19 +210,19 @@ document.querySelector('#film-inquiry').addEventListener('click', event => {
 
 
 const photos = [
-  {key:'corvette',file:'corvette-c7.jpg',title:'Corvette C7',category:'CORVETTE / SHOP COLLECTION',description:'A red Corvette C7 with black stripes, photographed inside the workshop. Corvette projects are one of the shop’s main specialties.',service:'Performance upgrades'},
-  {key:'welding',file:'corvette-welding.jpg',title:'Exhaust work',category:'EXHAUST FABRICATION & WELDING',description:'A look at exhaust welding beneath a Corvette on the lift. Original work photography supplied by the shop.',service:'Exhaust fabrication & welding'},
-  {key:'exhaust',file:'custom-exhaust.jpg',title:'Custom exhaust',category:'FABRICATION / PIPING & TIPS',description:'Piping, welds, and exhaust tips shown from underneath the vehicle. Discuss fitment and your goals directly with the shop.',service:'Exhaust fabrication & welding'},
-  {key:'tips',file:'exhaust-tips.jpg',title:'The finishing details',category:'EXHAUST FABRICATION',description:'A closer look at the exhaust tips and finished piping from the shop’s project collection.',service:'Exhaust fabrication & welding'},
-  {key:'turbo',file:'turbo-front.jpg',title:'Under the hood',category:'PERFORMANCE / PROJECT COLLECTION',description:'A turbo-equipped project car from the shop’s collection. The engine bay, piping, and details tell part of the build story.',service:'Performance upgrades'},
-  {key:'engine-bay',file:'turbo-build.jpg',title:'The engine bay',category:'PERFORMANCE UPGRADES',description:'A wider look at the engine bay and turbo setup in the shop’s original work photos.',service:'Performance upgrades'},
-  {key:'turbo-detail',file:'turbo-detail.jpg',title:'Up close',category:'FABRICATION / TURBO DETAILS',description:'A close look at the turbo, manifold, and piping. Ask the shop about the scope and fitment of your own project.',service:'Exhaust fabrication & welding'},
-  {key:'header-detail',file:'fabrication-detail.jpg',title:'Piping & welds',category:'CUSTOM FABRICATION',description:'Manifold and piping details from the same project, photographed up close during the work.',service:'Exhaust fabrication & welding'},
-  {key:'timing',file:'engine-detail.jpg',title:'The smaller details',category:'PERFORMANCE / ENGINE DETAILS',description:'Engine components photographed during the project. The shop can discuss the specific work and parts for your vehicle.',service:'Performance upgrades'},
-  {key:'intake',file:'intake-detail.jpg',title:'A closer look',category:'PERFORMANCE / ENGINE BAY',description:'Intake and engine-bay details from the shop’s project collection.',service:'Performance upgrades'},
-  {key:'side',file:'turbo-side.jpg',title:'The whole project',category:'PERFORMANCE / PROJECT COLLECTION',description:'A side view of the turbo-equipped project car. Supplied by the shop as an example of its work over the year.',service:'Performance upgrades'},
-  {key:'repair',file:'major-repair.jpg',title:'Inside the workshop',category:'EXTENSIVE REPAIRS',description:'A vehicle with its rear bodywork removed on the shop floor. Share your vehicle and what needs attention to discuss the repair scope.',service:'Repairs & maintenance'},
-  {key:'style',file:'custom-sedan.jpg',title:'A style of its own',category:'CUSTOM STYLE / PROJECT COLLECTION',description:'An orange custom sedan from the shop’s collection. For wraps and star lighting, bring your own vehicle and ideas to the conversation.',service:'Wraps & star lighting'}
+  {key:'corvette',file:'corvette-c7.jpg',title:'Corvette C7',category:'CORVETTE / SHOP COLLECTION',description:'A red C7 with black center stripes inside the workshop.',service:'Performance upgrades'},
+  {key:'welding',file:'corvette-welding.jpg',title:'Exhaust work',category:'EXHAUST FABRICATION & WELDING',description:'Exhaust welding beneath a Corvette on the lift.',service:'Exhaust fabrication & welding'},
+  {key:'exhaust',file:'custom-exhaust.jpg',title:'Custom exhaust',category:'FABRICATION / PIPING & TIPS',description:'Custom piping, welds, and exhaust tips viewed from below.',service:'Exhaust fabrication & welding'},
+  {key:'tips',file:'exhaust-tips.jpg',title:'The finishing details',category:'EXHAUST FABRICATION',description:'A closer view of the finished exhaust tips.',service:'Exhaust fabrication & welding'},
+  {key:'turbo',file:'turbo-front.jpg',title:'Under the hood',category:'PERFORMANCE / PROJECT COLLECTION',description:'The exposed turbo setup at the front of the project car.',service:'Performance upgrades'},
+  {key:'engine-bay',file:'turbo-build.jpg',title:'The engine bay',category:'PERFORMANCE UPGRADES',description:'A wider view of the engine bay, charge piping, and fittings.',service:'Performance upgrades'},
+  {key:'turbo-detail',file:'turbo-detail.jpg',title:'Up close',category:'FABRICATION / TURBO DETAILS',description:'The turbocharger, manifold, and connecting pipework up close.',service:'Exhaust fabrication & welding'},
+  {key:'header-detail',file:'fabrication-detail.jpg',title:'Piping & welds',category:'CUSTOM FABRICATION',description:'Manifold routing and welded pipe sections.',service:'Exhaust fabrication & welding'},
+  {key:'timing',file:'engine-detail.jpg',title:'The smaller details',category:'PERFORMANCE / ENGINE DETAILS',description:'Exposed timing components and adjustable cam gears.',service:'Performance upgrades'},
+  {key:'intake',file:'intake-detail.jpg',title:'A closer look',category:'PERFORMANCE / ENGINE BAY',description:'Intake piping and fittings against the gold engine bay.',service:'Performance upgrades'},
+  {key:'side',file:'turbo-side.jpg',title:'The whole project',category:'PERFORMANCE / PROJECT COLLECTION',description:'The turbo project with its hood open.',service:'Performance upgrades'},
+  {key:'repair',file:'major-repair.jpg',title:'Inside the workshop',category:'EXTENSIVE REPAIRS',description:'Rear bodywork removed during a repair on the shop floor.',service:'Repairs & maintenance'},
+  {key:'style',file:'custom-sedan.jpg',title:'A style of its own',category:'CUSTOM STYLE / PROJECT COLLECTION',description:'An orange custom sedan photographed at night.',service:'Wraps & star lighting'}
 ];
 const photoDialog = document.querySelector('#photo-dialog');
 const projectPhoto = document.querySelector('#project-photo');
