@@ -88,7 +88,7 @@ projectForm.addEventListener('submit', event => {
     return;
   }
   preparedMessage.value = [
-    `Hey Staggerd Performance!${name ? ` My name is ${name}.` : ''}`,
+    `Hey Staggered Performance!${name ? ` My name is ${name}.` : ''}`,
     `I’d like to talk about ${String(data.get('service')).toLowerCase()}.`,
     `My vehicle: ${vehicle}`,
     details,
@@ -123,7 +123,7 @@ document.querySelector('#copy-message').addEventListener('click', async () => {
 const films = {
   c6: {
     title:'Corvette C6', category:'INSIDE THE SHOP',
-    description:'A red Corvette C6 on the floor at Staggerd Performance. A look at the car, the space, and a little time behind the scenes.',
+    description:'A red Corvette C6 on the floor at Staggered Performance. A look at the car, the space, and a little time behind the scenes.',
     file:'./assets/c6-clip.mp4',poster:'./assets/c6-poster.jpg',
     original:'https://www.instagram.com/reel/DflG-AeT0l2/',length:'16 seconds',service:'Performance upgrades'
   },
@@ -276,7 +276,7 @@ document.querySelector('#photo-inquiry').addEventListener('click', event => {
 });
 
 // A real Google-provided review link is required before the public CTA appears.
-const siteConfig = window.STAGGERD_SITE || {};
+const siteConfig = window.STAGGERED_SITE || {};
 function isGoogleLink(value) {
   try {
     const url = new URL(value);

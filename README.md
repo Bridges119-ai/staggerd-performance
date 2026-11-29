@@ -1,10 +1,10 @@
-# Staggerd Performance
+# Staggered Performance
 
-Public website: https://staggerdperformance.pages.dev/
+Public website: https://staggeredperformance.pages.dev/
 
 ## Hosting
 
-Cloudflare Pages project: `staggerdperformance`.
+Cloudflare Pages project: `staggeredperformance`.
 
 The website is a buildless static site. `index.html` and its sibling files belong at the root of each upload, with the `assets` directory beside them. Cloudflare currently uses Direct Upload rather than an automatic Git connection. This repository is the source backup for future updates.
 
