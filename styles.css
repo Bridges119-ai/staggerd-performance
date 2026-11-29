@@ -341,6 +341,7 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
 .review-qr-card>p{font-size:.75rem;font-weight:bold;letter-spacing:.1em;margin-bottom:10px}
 .review-qr-card a{display:block;background:#fff}.review-qr-card img{display:block;width:100%;height:auto}
 .review-qr-card figcaption{font-size:.75rem;line-height:1.6;margin-top:10px;color:#55555c}
+.google-review-section .review-qr-card>p{font-size:.75rem;line-height:1.5;color:#27272b;margin:0 0 10px}
 .review-header{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-block:28px;border-bottom:1px solid var(--line)}
 .review-home-link{font-size:.875rem;text-decoration:underline;text-underline-offset:6px;color:#c6c6ce}
 .review-main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:65px;align-items:center;padding-block:78px}
