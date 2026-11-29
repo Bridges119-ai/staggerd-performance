@@ -12,8 +12,14 @@ The website is a buildless static site. `index.html` and its sibling files belon
 
 The site includes owner-supplied work photos, Instagram highlights, service information, the shop address, and an Instagram inquiry composer. The composer creates a draft for the visitor to send; it does not submit an appointment or store an inquiry.
 
-The shop phone, shop email, unit number and hours remain unconfirmed. No personal phone number from the text screenshots is published.
+The user approved (303) 725-1744 as the current public business phone on November 29, 2026 and confirmed there is no unit number. Shop email and hours remain unconfirmed.
 
-Google Maps and review buttons should only be configured after the shop owner verifies the real Google Business Profile. Update `site-config.js` with its actual Maps/review URLs and verified flag when available. No review score or testimonials are invented.
+Google Business Profile was created as Staggered Performance under the authorized Google account, with the confirmed address, phone, website, six custom services, description, Instagram profile, and five owner work photos. Google requires an on-site business video before the profile becomes public and reviews can open.
+
+The permanent QR code points to https://staggeredperformance.pages.dev/review. It currently explains that reviews are pending and offers direct contact. After Google verification, update `site-config.js` with the real Google-provided Maps/review URLs and set `googleProfileVerified` to true. Both the homepage and review page will then show the Google review action; the printed QR code stays the same. Never infer a public review URL from an internal Business Profile ID. No review score or testimonials are invented.
+
+QR downloads: `review-qr.png` (print quality, 1312 px) and `review-qr.svg` (scalable). Black modules on white with a four-module quiet zone and M error correction. QR artwork contains only the public review-page URL.
+
+After editing, publish the complete static directory to the same Cloudflare Pages Direct Upload project and update this GitHub source backup. The public upload archive excludes README.md.
 
 Canonical metadata and `sitemap.xml` use the Cloudflare address. Shop branding and media remain the property of their respective owners. Font licenses are included in `assets`.

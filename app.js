@@ -275,7 +275,7 @@ document.querySelector('#photo-inquiry').addEventListener('click', event => {
   photoDialog.close();
 });
 
-// A real Google-provided review link is required before the public CTA appears.
+// Keep the permanent QR destination useful while Google verification is pending.
 const siteConfig = window.STAGGERED_SITE || {};
 function isGoogleLink(value) {
   try {
@@ -285,7 +285,10 @@ function isGoogleLink(value) {
 }
 if (siteConfig.googleProfileVerified && isGoogleLink(siteConfig.googleReviewUrl)) {
   document.querySelector('#google-review-link').href = siteConfig.googleReviewUrl;
-  document.querySelector('#google-reviews').hidden = false;
+  document.querySelector('#google-review-link').textContent = 'Leave a Google review';
+  document.querySelector('#google-review-link').target = '_blank';
+  document.querySelector('#review-intro').textContent = 'Tell others about your visit to Staggered Performance. Scan the code or leave a review here.';
+  document.querySelector('#review-availability').textContent = 'GOOGLE REVIEWS';
 }
 if (siteConfig.googleProfileVerified && isGoogleLink(siteConfig.googleMapsUrl)) {
   document.querySelectorAll('.directions-link').forEach(link => { link.href = siteConfig.googleMapsUrl; });

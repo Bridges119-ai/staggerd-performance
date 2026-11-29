@@ -323,3 +323,60 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
 /* Keep project and viewer metadata readable at every breakpoint. */
 .project-secondary-grid .project-tag,.project-secondary-grid .project-play,.film-thumb-title small,.film-strip-heading>span,.vehicle-focus .service-kicker,.photo-info .eyebrow,.photo-info .service-kicker{font-size:.75rem}
 @media(min-width:701px){.film-thumb-title{font-size:.875rem}}
+
+/* Contact shortcuts and the permanent review destination. */
+.header-phone{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;font-size:.875rem;color:#d4d4da;min-height:44px}
+.header-phone svg{width:18px;height:18px}.header-phone:hover{color:#fff}
+.phone-contact strong{font-family:var(--display);font-size:2rem;font-weight:600;letter-spacing:.015em}
+.phone-contact+.direct-contact{margin-top:20px}.phone-contact .social-circle{color:var(--red)}
+.mobile-contact-bar{display:none}
+.google-review-section{padding:76px 0;background:#131315}
+.google-review-section>.review-section-grid{display:grid;grid-template-columns:minmax(0,1fr) 266px;gap:70px;align-items:center}
+.google-review-section h2{font-size:clamp(3.2rem,5.3vw,5rem);line-height:.98}
+.google-review-section #review-intro{max-width:590px;line-height:1.85;color:#b8b8c0;margin-top:22px}
+.review-section-actions{display:flex;align-items:center;flex-wrap:wrap;gap:23px;margin-top:27px}
+.review-download{font-size:.875rem;color:#b8b8c0;text-decoration:underline;text-underline-offset:5px;padding-block:10px}
+.review-download:hover{color:#fff}
+.review-qr-card{padding:18px;background:#f7f7f5;color:#171719;text-align:center;border-top:4px solid var(--red)}
+.review-qr-card>p{font-size:.75rem;font-weight:bold;letter-spacing:.1em;margin-bottom:10px}
+.review-qr-card a{display:block;background:#fff}.review-qr-card img{display:block;width:100%;height:auto}
+.review-qr-card figcaption{font-size:.75rem;line-height:1.6;margin-top:10px;color:#55555c}
+.review-header{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-block:28px;border-bottom:1px solid var(--line)}
+.review-home-link{font-size:.875rem;text-decoration:underline;text-underline-offset:6px;color:#c6c6ce}
+.review-main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:65px;align-items:center;padding-block:78px}
+.review-copy h1{font-size:clamp(3.7rem,6vw,6rem);line-height:.96}
+.review-copy h1 em{display:block;margin-top:7px}
+.review-state{margin-top:36px}.review-state>p:not(.review-state-label){max-width:575px;color:#babac3;line-height:1.85;margin-top:15px}
+.review-state-label{font-size:.75rem;font-weight:bold;letter-spacing:.12em;color:#e0e0e6;line-height:1.8}
+.review-page-actions{display:flex;flex-direction:column;align-items:flex-start;gap:22px;margin-top:26px}
+.review-page-actions .underlined-link{font-size:.875rem}.review-state>.button{margin-top:27px}
+.review-photo{position:relative;align-self:stretch;min-height:500px;max-height:650px;overflow:hidden;background:#222}
+.review-photo>img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.review-photo figcaption{position:absolute;bottom:0;inset-inline:0;background:linear-gradient(transparent,#000d);padding:35px 20px 19px;font-size:.75rem;letter-spacing:.08em;line-height:1.7;color:#ddd}
+.review-footer{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);padding-block:23px 30px;font-size:.8125rem;color:#b1b1ba}
+.review-footer address{font-style:normal}.review-footer>a{text-decoration:underline;text-underline-offset:4px}
+@media(min-width:701px) and (max-width:1150px){.header-phone span{display:none}.header-phone{justify-content:center;width:30px}.header-actions{gap:16px}}
+@media(max-width:900px){.google-review-section>.review-section-grid{gap:40px;grid-template-columns:minmax(0,1fr) 228px}.review-main{gap:35px}.review-copy h1{font-size:4.3rem}.review-photo{min-height:520px}}
+@media(max-width:700px){
+  body:not(.review-page){padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+  html{scroll-padding-bottom:90px}
+  .phone-contact strong{font-size:2rem}.phone-contact+.direct-contact{margin-top:18px}
+  .mobile-contact-bar{position:fixed;bottom:0;left:0;right:0;z-index:45;display:grid;grid-template-columns:1fr 1fr;background:#0b0b0cf5;border-top:1px solid #ffffff30;padding:9px 15px calc(9px + env(safe-area-inset-bottom,0px));gap:10px;backdrop-filter:blur(15px)}
+  .mobile-contact-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 10px;font-size:.875rem;font-weight:bold;line-height:1.5;border:1px solid #ffffff45}
+  .mobile-contact-bar a:last-child{background:var(--red);border-color:var(--red)}
+  .mobile-contact-bar svg{width:17px;height:17px}.dialog-open .mobile-contact-bar{visibility:hidden}
+  .google-review-section{padding:58px 0}
+  .google-review-section>.review-section-grid{grid-template-columns:1fr;gap:33px}
+  .google-review-section h2{font-size:3.4rem}.google-review-section #review-intro{font-size:1rem;margin-top:22px}
+  .review-section-actions{gap:16px 22px;margin-top:22px}.google-review-section .button{margin-top:0;min-height:49px}
+  .review-qr-card{width:246px;max-width:100%;justify-self:start}
+  .review-header{padding-block:23px;gap:20px}.review-header .brand-name b{font-size:1.6rem}.review-header .brand-name>span{font-size:.5rem;letter-spacing:.35em}.review-header .brand{gap:7px}.review-header .brand-emblem{width:24px;height:26px;gap:2px}
+  .review-home-link{font-size:.8125rem;line-height:1.5;max-width:80px;text-align:right}
+  .review-main{grid-template-columns:1fr;gap:38px;padding-block:49px 40px}
+  .review-copy h1{font-size:clamp(3.3rem,13vw,5.6rem)}.review-copy .eyebrow{font-size:.75rem;margin-bottom:24px}
+  .review-state{margin-top:27px}.review-state>p:not(.review-state-label){font-size:1rem}
+  .review-state-label{font-size:.75rem}.review-page-actions{gap:19px;margin-top:24px}
+  .review-page-actions .button{width:100%;min-height:52px}.review-photo{min-height:0;height:390px;max-height:none}
+  .review-photo>img{object-position:50% 54%}.review-photo figcaption{font-size:.6875rem}
+  .review-footer{display:flex;flex-direction:column;gap:7px;padding-block:22px 28px;font-size:.8125rem}
+}
