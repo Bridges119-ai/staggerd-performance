@@ -401,3 +401,12 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
   .hero .hero-actions{margin-top:25px}
   .hero .hero-actions .button{min-height:50px;padding-inline:23px}
 }
+
+/* Confirmed shop contact details and local business hours. */
+.email-contact{margin-top:20px}
+.shop-hours{margin-top:26px;padding-top:23px;border-top:1px solid #cdcdcf}
+.shop-hours h3{font-family:var(--body);font-size:.875rem;letter-spacing:.08em;line-height:1.5;margin:0 0 14px}
+.shop-hours dl{margin:0;font-size:.875rem;line-height:1.65;font-variant-numeric:tabular-nums}
+.shop-hours dl>div{display:flex;justify-content:space-between;gap:16px;padding:5px 0}
+.shop-hours dt{color:#606068}.shop-hours dd{margin:0;text-align:right;white-space:nowrap;color:#202024}
+.hours-timezone{display:block;margin-top:11px;color:#606068;font-size:.875rem}

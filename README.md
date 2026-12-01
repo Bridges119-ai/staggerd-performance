@@ -12,7 +12,7 @@ The website is a buildless static site. `index.html` and its sibling files belon
 
 The site includes owner-supplied work photos, Instagram highlights, service information, the shop address, and an Instagram inquiry composer. The composer creates a draft for the visitor to send; it does not submit an appointment or store an inquiry.
 
-The user approved (720) 288-6906 as the current public business phone on December 1, 2026 and confirmed there is no unit number. Shop email and hours remain unconfirmed.
+The user approved (720) 288-6906 as the current public business phone on December 1, 2026 and confirmed there is no unit number. The owner supplied ngprain@outlook.com and confirmed these hours on December 1, 2026: Monday–Thursday 9:30 AM–8 PM; Friday 8:30 AM–6:30 PM; Saturday 8:30 AM–noon; Sunday closed. Hours use local Mountain Time.
 
 Google Business Profile was created as Staggered Performance under the authorized Google account, with the confirmed address, phone, website, six custom services, description, Instagram profile, and five owner work photos. Google requires an on-site business video before the profile becomes public and reviews can open.
 
