@@ -58,6 +58,11 @@ const projectForm = document.querySelector('#project-form');
 const resultPanel = document.querySelector('#message-result');
 const preparedMessage = document.querySelector('#prepared-message');
 const copyStatus = document.querySelector('#copy-status');
+const emailMessage = document.querySelector('#email-message');
+function updateEmailDraft() {
+  emailMessage.href = `mailto:ngprain@outlook.com?subject=${encodeURIComponent('Project inquiry — ' + projectForm.elements.vehicle.value.trim())}&body=${encodeURIComponent(preparedMessage.value)}`;
+}
+preparedMessage.addEventListener('input', updateEmailDraft);
 function editInquiry() {
   projectForm.hidden = false;
   resultPanel.hidden = true;
@@ -95,6 +100,7 @@ projectForm.addEventListener('submit', event => {
     'What would be the next step? Thanks!'
   ].join('\n\n');
   copyStatus.textContent = '';
+  updateEmailDraft();
   projectForm.hidden = true;
   resultPanel.hidden = false;
   preparedMessage.focus({preventScroll:true});
@@ -112,30 +118,30 @@ document.querySelector('#copy-message').addEventListener('click', async () => {
   }
   try {
     await navigator.clipboard.writeText(preparedMessage.value);
-    copyStatus.textContent = 'Copied. Open Instagram and paste it into a message to the shop.';
+    copyStatus.textContent = 'Copied. Paste it into your email or Instagram message.';
   } catch {
     preparedMessage.focus();
     preparedMessage.select();
-    copyStatus.textContent = 'Select and copy your message above, then paste it into Instagram.';
+    copyStatus.textContent = 'Select and copy your message above, then paste it into your email or Instagram message.';
   }
 });
 
 const films = {
   c6: {
     title:'Corvette C6', category:'INSIDE THE SHOP',
-    description:'A red Corvette C6 on the floor at Staggered Performance. A look at the car, the space, and a little time behind the scenes.',
+    description:'A red Corvette C6 inside the workshop.',
     file:'./assets/c6-sound.mp4',poster:'./assets/c6-poster.jpg',
     original:'https://www.instagram.com/reel/DflG-AeT0l2/',length:'16 seconds',service:'Performance upgrades'
   },
   headers: {
     title:'C6 headers\n& mid-pipe', category:'PERFORMANCE WORK',
-    description:'A black Corvette C6 in for headers and a full mid-pipe, as shared by the shop. Take a closer look at the car inside the garage.',
+    description:'A black Corvette C6 in for headers and a full mid-pipe.',
     file:'./assets/headers-sound.mp4',poster:'./assets/headers-poster.jpg',
     original:'https://www.instagram.com/reel/DeUuJqOzPSg/',length:'20 seconds',service:'Exhaust fabrication & welding'
   },
   bmw: {
     title:'BMW at the shop', category:'FROM THE SHOP’S COLLECTION',
-    description:'A white BMW inside the workshop, from the video supplied by the shop. BMW projects are welcome—ask about your specific vehicle and the work you have in mind.',
+    description:'A white BMW inside the workshop. Ask about service for your specific model.',
     file:'./assets/bmw-sound.mp4',poster:'./assets/bmw-upload.jpg',
     original:null,length:'10 seconds',service:'Repairs & maintenance'
   }
@@ -297,7 +303,7 @@ if (siteConfig.googleProfileVerified && isGoogleLink(siteConfig.googleMapsUrl)) 
 const ambientVideo = document.querySelector('#ambient-film');
 const ambientToggle = document.querySelector('#ambient-toggle');
 let heroInView = true;
-let manuallyPaused = false;
+let manuallyPaused = true;
 let ambientFailed = false;
 function syncAmbient() {
   const shouldPlay = desktopMedia.matches && !prefersReducedMotion.matches && !navigator.connection?.saveData && heroInView && !filmDialog.open && !photoDialog.open && !document.hidden && !manuallyPaused && !ambientFailed;
@@ -305,6 +311,12 @@ function syncAmbient() {
     if (!ambientVideo.getAttribute('src')) ambientVideo.src = ambientVideo.dataset.src;
     ambientVideo.play().catch(() => { ambientToggle.hidden = true; });
   } else ambientVideo.pause();
+}
+if (desktopMedia.matches && !prefersReducedMotion.matches && !navigator.connection?.saveData) {
+  ambientToggle.hidden = false;
+  ambientToggle.setAttribute('aria-label', 'Play background video');
+  ambientToggle.querySelector('span').textContent = 'Play motion';
+  ambientToggle.querySelector('use').setAttribute('href', '#icon-play');
 }
 ambientVideo.addEventListener('playing', () => {
   ambientVideo.classList.add('has-frame');
